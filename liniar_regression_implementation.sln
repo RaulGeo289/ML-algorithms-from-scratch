@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "liniar_regression_implementation", "liniar_regression_implementation\liniar_regression_implementation.pyproj", "{35C67DAC-0F62-448F-946A-E84DFFE10860}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "test_python", "..\..\test_python\test_python\test_python.pyproj", "{3CC67CBF-5B72-4FF9-843A-5DFE9C648D3C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{35C67DAC-0F62-448F-946A-E84DFFE10860}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35C67DAC-0F62-448F-946A-E84DFFE10860}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3CC67CBF-5B72-4FF9-843A-5DFE9C648D3C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3CC67CBF-5B72-4FF9-843A-5DFE9C648D3C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {37E1DB90-8142-41BF-A604-3BE0943A0322}
+	EndGlobalSection
+EndGlobal
